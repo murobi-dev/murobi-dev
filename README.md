@@ -11,6 +11,7 @@ Currently creative director at [Nomos Trade](https://nomos.trade), a prediction 
 - **[Nomos Trade](https://nomos.trade)** — brand, product UI and motion films, built from the ground up
 - **[Cypherpunk](https://cypherpunk.com)** — designed and deployed the website for a Nasdaq-listed privacy company
 - **[RWA.wtf](https://rwa.wtf)** — UI direction and structure for a real-world-asset perpetuals terminal
+- **[Pesafi](https://github.com/murobi-dev/pesafi-app)** — personal finance app for East Africa, designed and built end to end: budgets, Vikoba savings groups, AI receipt scanning ([landing page](https://github.com/murobi-dev/pesafi-landing))
 - **[Portfolio](https://github.com/murobi-dev/portfolio)** — the source of [ladslaus.dev](https://www.ladslaus.dev): React 19, Tailwind v4, CSS-only motion
 
 ### Tools
